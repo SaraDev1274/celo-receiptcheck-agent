@@ -1,0 +1,15 @@
+{
+  "name": "receiptcheck-celo-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Pay-per-request verification agent on Celo mainnet (ERC-8004 + x402) — Celo Agents Open for Business hackathon scaffold",
+  "scripts": {
+    "check": "node --check src/server.mjs && node --check scripts/register-8004.mjs && node -e \"JSON.parse(require('fs').readFileSync('public/agent.json','utf8')); console.log('agent.json OK')\"",
+    "start": "node src/server.mjs"
+  },
+  "dependencies": {
+    "viem": "^2.21.0"
+  },
+  "license": "MIT"
+}
