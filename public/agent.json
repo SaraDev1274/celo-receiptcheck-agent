@@ -2,9 +2,9 @@
   "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
   "name": "ReceiptCheck Agent",
   "description": "A pay-per-request verification agent on Celo mainnet. Other agents and small businesses pay a tiny USDt amount over x402 to get a signed, checkable attestation that a URL, invoice page, or delivery page said what it claimed at a given time. Every counted transaction carries the hackathon attribution tag.",
-  "image": "https://raw.githubusercontent.com/SaraDev1274/celo-receiptcheck-agent/main/logo.png",
+  "image": "https://sarastreme.wordpress.com/wp-content/uploads/2026/12/logo.png",
   "services": [
-    { "name": "web", "endpoint": "https://example.invalid/" },
+    { "name": "web", "endpoint": "https://saradev1274.github.io/celo-receiptcheck-agent/" },
     { "name": "wallet", "endpoint": "eip155:42220:0xbb6752885BC57216c0eE5E678BccEb248a55BE9D" }
   ],
   "x402Support": true,
